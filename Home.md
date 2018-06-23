@@ -1,1 +1,1 @@
-Welcome to the phpmeteo wiki!
+Welcome to the phpMeteo translations wiki!
